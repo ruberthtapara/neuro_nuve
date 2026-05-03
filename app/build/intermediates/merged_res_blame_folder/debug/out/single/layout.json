@@ -1,0 +1,22 @@
+[
+    {
+        "merged": "com.tecsup.neuromove.app-mergeDebugResources-41:/layout/activity_login.xml",
+        "source": "com.tecsup.neuromove.app-main-44:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.tecsup.neuromove.app-mergeDebugResources-41:/layout/activity_register.xml",
+        "source": "com.tecsup.neuromove.app-main-44:/layout/activity_register.xml"
+    },
+    {
+        "merged": "com.tecsup.neuromove.app-mergeDebugResources-41:/layout/item_spinner_dropdown.xml",
+        "source": "com.tecsup.neuromove.app-main-44:/layout/item_spinner_dropdown.xml"
+    },
+    {
+        "merged": "com.tecsup.neuromove.app-mergeDebugResources-41:/layout/item_spinner.xml",
+        "source": "com.tecsup.neuromove.app-main-44:/layout/item_spinner.xml"
+    },
+    {
+        "merged": "com.tecsup.neuromove.app-mergeDebugResources-41:/layout/activity_home.xml",
+        "source": "com.tecsup.neuromove.app-main-44:/layout/activity_home.xml"
+    }
+]

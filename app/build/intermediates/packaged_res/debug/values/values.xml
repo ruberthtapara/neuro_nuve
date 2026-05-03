@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent">#F5A623</color>
+    <color name="bg_dark">#060D1F</color>
+    <color name="bg_dark2">#0B1630</color>
+    <color name="card_bg">#111E3A</color>
+    <color name="colorBackground">#060D1F</color>
+    <color name="colorError">#EF4444</color>
+    <color name="colorOnBackground">#E8EDF5</color>
+    <color name="colorOnError">#FFFFFF</color>
+    <color name="colorOnPrimary">#060D1F</color>
+    <color name="colorOnSecondary">#060D1F</color>
+    <color name="colorOnSurface">#E8EDF5</color>
+    <color name="colorPrimary">#0ABFBC</color>
+    <color name="colorPrimaryVariant">#07908E</color>
+    <color name="colorSecondary">#F5A623</color>
+    <color name="colorSurface">#111E3A</color>
+    <color name="divider">#1A2540</color>
+    <color name="purple">#7B5EA7</color>
+    <color name="teal">#0ABFBC</color>
+    <color name="teal_alpha">#1A0ABFBC</color>
+    <color name="teal_dark">#07908E</color>
+    <color name="text_hint">#4A5568</color>
+    <color name="text_muted">#7A8599</color>
+    <color name="text_primary">#E8EDF5</color>
+    <string name="app_name">NeuroMove</string>
+    <style name="NMInputLayout" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+        <item name="boxBackgroundColor">#0D1A33</item>
+        <item name="boxStrokeColor">@color/divider</item>
+        <item name="boxStrokeWidth">1dp</item>
+        <item name="boxCornerRadiusTopStart">10dp</item>
+        <item name="boxCornerRadiusTopEnd">10dp</item>
+        <item name="boxCornerRadiusBottomStart">10dp</item>
+        <item name="boxCornerRadiusBottomEnd">10dp</item>
+        <item name="hintTextColor">@color/text_hint</item>
+        <item name="android:textColorHint">@color/text_hint</item>
+        <item name="endIconTint">@color/text_muted</item>
+    </style>
+    <style name="NMSnackbar" parent="Widget.MaterialComponents.Snackbar">
+        <item name="android:background">@color/card_bg</item>
+        <item name="actionTextColorAlpha">1</item>
+    </style>
+    <style name="Theme.NeuroMove" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/teal</item>
+        <item name="colorPrimaryVariant">@color/teal_dark</item>
+        <item name="colorOnPrimary">@color/bg_dark</item>
+        <item name="colorSecondary">@color/accent</item>
+        <item name="colorSurface">@color/card_bg</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="android:colorBackground">@color/bg_dark</item>
+        <item name="android:statusBarColor">@color/bg_dark</item>
+        <item name="android:navigationBarColor">@color/bg_dark</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="snackbarStyle">@style/NMSnackbar</item>
+    </style>
+    <style name="Theme.NeuroMove.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/bg_dark</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_star_logo</item>
+        <item name="postSplashScreenTheme">@style/Theme.NeuroMove</item>
+    </style>
+</resources>
